@@ -1,6 +1,10 @@
 {
   "name": "myshelf-open",
   "version": "0.1.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zerohandoffs/MyShelf.git"
+  },
   "license": "MIT",
   "private": true,
   "type": "module",
