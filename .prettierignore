@@ -1,0 +1,8 @@
+dist
+node_modules
+public
+.work
+examples
+client/src/core/collection.js
+client/src/finish/weights.json
+package-lock.json

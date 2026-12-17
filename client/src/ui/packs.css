@@ -1,0 +1,123 @@
+.scene-card .depth-label {
+  flex-shrink: 0;
+  color: var(--green);
+  background: var(--soft);
+  border-radius: 5px;
+  padding: 2px 6px;
+  font-size: 10px;
+  line-height: 1.4;
+}
+.pack-dock {
+  flex-shrink: 0;
+  grid-column: 1 / -1;
+  border-top: 1px solid var(--line);
+  border-radius: 0;
+  color: var(--green);
+  font-size: 12px;
+  padding: 15px var(--inset);
+}
+.pack-dock span {
+  color: var(--ink);
+  font-weight: 650;
+}
+.pack-dock b {
+  margin-left: auto;
+  font-weight: 570;
+}
+.packs-dialog {
+  width: 458px;
+}
+.pack-status {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: var(--soft);
+  color: var(--green);
+  border-radius: 12px;
+  padding: 16px;
+}
+.pack-status.pending {
+  background: var(--hover);
+}
+.pack-status.pending svg {
+  animation: pack-spin 1.3s linear infinite;
+}
+@keyframes pack-spin {
+  to { transform: rotate(360deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pack-status.pending svg { animation: none; }
+}
+.pack-status.error {
+  color: #8c4032;
+  background: #fff1ec;
+}
+.packs-dialog small {
+  color: #606962;
+  font-size: 12px;
+  font-weight: 450;
+  line-height: 1.5;
+}
+.pack-status small,
+.bundled-packs small,
+.pack-list span small {
+  display: block;
+  margin-top: 3px;
+  overflow-wrap: anywhere;
+}
+.pack-line {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 12px 5px;
+  width: 100%;
+  color: var(--green);
+  font-size: 13px;
+  text-align: left;
+}
+.pack-line span {
+  flex: 1;
+  color: var(--ink);
+  font-weight: 610;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+.pack-line input {
+  accent-color: var(--green);
+  width: 16px;
+  height: 16px;
+  margin: 0;
+}
+.pack-list .pack-required[hidden] {
+  display: none;
+}
+.pack-list .pack-required {
+  color: var(--green);
+  font-weight: 650;
+}
+.pack-list {
+  margin-top: 8px;
+}
+.pack-list label {
+  cursor: pointer;
+  border-bottom: 1px solid var(--line);
+}
+#pack-content button {
+  margin-top: 16px;
+}
+#pack-content button:disabled {
+  color: var(--muted);
+  background: var(--hover);
+}
+#pack-installed h3 {
+  margin: 23px 0 3px;
+  font-size: 13px;
+}
+#pack-installed .pack-line + .pack-line {
+  border-top: 1px solid var(--line);
+  border-radius: 0;
+}
+@media (max-width: 760px) {
+  .pack-dock { padding: 9px 14px; }
+  .packs-dialog { padding: 18px; }
+}

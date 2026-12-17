@@ -1,0 +1,224 @@
+.provider-dialog {
+  width: min(728px, 95vw);
+  color: var(--ink);
+}
+.provider-grid {
+  display: grid;
+  grid-template-columns: 195px minmax(0, 1fr);
+  gap: clamp(15px, 3vw, 32px);
+}
+.provider-list {
+  background: #f6f7f5;
+  padding: 6px;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.provider-list button {
+  text-align: left;
+  justify-content: flex-start;
+  font-size: 13px;
+  font-weight: 650;
+  gap: 10px;
+  min-height: 55px;
+  padding: 8px 11px;
+}
+.provider-list span {
+  flex: 1;
+}
+.provider-list small {
+  display: block;
+  font-size: 11px;
+  color: #69736c;
+  font-weight: 500;
+  margin-top: 3px;
+}
+.provider-list button[aria-pressed='true'] {
+  background: white;
+  color: var(--green);
+  box-shadow: 0 1px 4px #18271e15;
+}
+.provider-list button[aria-pressed='true'] small {
+  color: var(--green);
+}
+.provider-fields {
+  justify-content: flex-start;
+  gap: 11px;
+  padding: 6px 0;
+}
+.provider-title {
+  font-size: 19px;
+  font-weight: 690;
+  letter-spacing: -0.5px;
+}
+.provider-fields .remember-key {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  cursor: pointer;
+}
+.remember-key input[type='checkbox'] {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: var(--green);
+}
+.provider-fields input[type='password'],
+.image-service select,
+.manual-flow textarea {
+  width: 100%;
+  min-width: 0;
+  padding: 9px 10px;
+  margin-top: 5px;
+  background: #f9faf8;
+  border: 1px solid #dde2dc;
+  border-radius: 9px;
+  font:
+    500 13px/1.45 DM,
+    Arial,
+    sans-serif;
+  color: var(--ink);
+}
+.image-service select:focus-visible {
+  outline: 2px solid #52917c;
+}
+.provider-note,
+.provider-message:not(:empty) {
+  background: var(--soft);
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 560;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 12px;
+  border-radius: 9px;
+}
+.provider-message.failed {
+  color: #933d2d;
+  background: #fff3ec;
+}
+.provider-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: auto;
+  flex-wrap: wrap;
+}
+.provider-actions button {
+  flex: 1;
+  min-height: 40px;
+  font-size: 13px;
+  gap: 6px;
+  padding: 8px 12px;
+}
+.provider-fields #remove-provider {
+  align-self: flex-start;
+  min-height: 28px;
+  width: auto;
+  font-size: 12px;
+  color: #a54234;
+  padding: 3px 5px;
+}
+.provider-fields button:disabled,
+.manual-flow button:disabled {
+  opacity: 0.55;
+}
+.service-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.service-head .link {
+  font-size: 12px;
+  gap: 4px;
+  padding: 5px 7px;
+}
+.image-service small {
+  margin-top: 7px;
+  overflow-wrap: anywhere;
+}
+.cost strong {
+  color: var(--green);
+  white-space: nowrap;
+}
+.studio-controls a,
+.manual-flow summary {
+  color: var(--green);
+  text-underline-offset: 3px;
+}
+.manual-flow {
+  display: grid;
+  gap: 7px;
+  min-width: 0;
+}
+.manual-flow button {
+  font-size: 13px;
+  min-height: 37px;
+  white-space: normal;
+}
+.manual-flow summary {
+  font-size: 12px;
+  cursor: pointer;
+}
+.manual-flow textarea {
+  resize: vertical;
+  font-size: 12px;
+}
+#manual-import {
+  border: 1.5px dashed #8fae9c;
+  background: #f1f7f3;
+  color: var(--green);
+  min-height: 62px;
+  padding: 10px;
+  font-size: 12.5px;
+}
+#manual-import:hover {
+  background: var(--soft);
+}
+.object-reference {
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: #f1f2ee;
+  padding: 14px;
+}
+.object-reference canvas {
+  max-width: 100%;
+  max-height: 54vh;
+  border-radius: 7px;
+  box-shadow: 0 2px 12px #17372d09;
+}
+.studio-controls button#object-ai {
+  white-space: normal;
+}
+@media (max-width: 640px) {
+  .provider-dialog {
+    padding: 16px;
+  }
+  .provider-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+  .provider-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .provider-list button {
+    font-size: 12px;
+    min-height: 44px;
+    padding: 6px;
+    gap: 5px;
+    white-space: normal;
+  }
+  .provider-list button > svg:first-child {
+    display: none;
+  }
+  .provider-list small {
+    font-size: 10.5px;
+  }
+  .object-reference canvas {
+    max-height: 27vh;
+  }
+}

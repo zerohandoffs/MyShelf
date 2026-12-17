@@ -1,0 +1,46 @@
+MyShelf Content License 1.0
+
+What this license covers
+
+This license covers the original artwork supplied with the MyShelf Open
+sample and starter collections, including SD and HD object images, room
+artwork, textures and scene previews. An additional pack is covered only
+if its publisher explicitly identifies it as licensed under this version.
+
+The software and its documentation have a separate MIT license. This
+content license does not cover user uploads, third-party material, model
+files or the private extended catalogue.
+
+What you can do
+
+The rights holders grant you a worldwide, non-exclusive, royalty-free
+license to do the following for personal or commercial purposes.
+
+1. Copy, edit and combine the artwork to create backgrounds.
+2. Use, publish and share finished backgrounds, including in work meetings,
+   client presentations, videos and monetized streams on YouTube, Twitch
+   or other platforms.
+3. Include the original or modified artwork as part of MyShelf Open or a
+   fork that provides a working version of the MyShelf background editor.
+   You may distribute the editor in source or built form. Keep this license
+   with the artwork so recipients know their rights.
+
+No creator credit, watermark or link is required on your backgrounds,
+presentations, videos or streams.
+
+What needs separate permission
+
+You need separate permission from the rights holders to sell, give away
+or otherwise distribute artwork as standalone assets, individually or in
+packs, or to include it in another application's asset library outside
+the MyShelf fork permission above. This applies even if the artwork has
+been edited, resized, converted to another format or exported as an
+isolated object.
+
+A finished background is a composed scene shared as a single image or
+as part of a video or stream. A set of reusable objects, textures or
+separable artwork layers is an asset collection.
+
+Each rights holder retains ownership and grants only the rights they can
+license. You retain your rights in your own material. Nothing here limits
+uses that the law already allows without permission.

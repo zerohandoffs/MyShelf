@@ -1,0 +1,203 @@
+.rig {
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+}
+.rig-tag,
+.comparefoot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+.rig-tag {
+  margin: 2px 0 14px;
+  font-size: 16px;
+  letter-spacing: -0.25px;
+}
+.rig-tag span,
+#kew-engine:not(:empty) {
+  color: var(--green);
+  background: var(--soft);
+  font-size: 11px;
+  font-weight: 720;
+  border-radius: 6px;
+  padding: 4px 7px;
+}
+.rig-tag b {
+  overflow-wrap: anywhere;
+}
+.rig-grid button:not(:has(img)) {
+  min-height: 38px;
+}
+.rig > h3 {
+  margin-top: 20px;
+}
+.rig-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+  margin: 0 0 18px;
+}
+.rig-grid button {
+  display: grid;
+  grid-template-columns: 100%;
+  text-align: left;
+  padding: 3px;
+  gap: 5px;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: #fff;
+}
+.rig-grid button[aria-pressed='true'] {
+  border-color: var(--green);
+  background: var(--soft);
+  color: var(--green);
+}
+.rig-grid img {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  border-radius: 7px;
+}
+.rig-grid span {
+  padding: 0 0 3px 5px;
+  font-size: 12px;
+  font-weight: 640;
+}
+.rig .range {
+  margin: 12px 0;
+}
+.rig section {
+  margin-top: 18px;
+}
+.compare-dialog {
+  width: min(1650px, 96vw);
+  padding: 22px;
+  border: 0;
+}
+.comparison {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  position: relative;
+  --split: 50%;
+}
+.comparison figure {
+  margin: 0;
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+}
+.comparison canvas {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16/9;
+}
+.comparison figcaption {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 6px 11px;
+  color: white;
+  font-weight: 620;
+  font-size: 13px;
+  background: #1e211bc9;
+  border-radius: 7px;
+}
+.comparison input,
+.comparison .divider {
+  display: none;
+}
+.comparison.wipe {
+  display: block;
+  margin: auto;
+  width: min(100%, calc((100dvh - 215px) * 1.77777778));
+  border-radius: 10px;
+  overflow: hidden;
+}
+.wipe figure:first-child {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  clip-path: inset(0 calc(100% - var(--split)) 0 0);
+}
+.wipe figure:nth-child(2) figcaption {
+  left: auto;
+  right: 12px;
+}
+.wipe .divider {
+  display: grid;
+  place-content: center;
+  background: white;
+  position: absolute;
+  left: var(--split);
+  width: 2px;
+  top: 0;
+  bottom: 0;
+  z-index: 2;
+}
+.wipe .divider span {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: white;
+  color: var(--green);
+  box-shadow: 0 2px 15px #0004;
+}
+.wipe #wipe {
+  display: block;
+  opacity: 0;
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  cursor: ew-resize;
+  z-index: 3;
+  touch-action: none;
+}
+.comparison:has(input:focus-visible) {
+  outline: 3px solid var(--green);
+}
+.comparefoot {
+  margin-top: 15px;
+}
+.comparefoot small {
+  font-size: 13px;
+  color: #58605d;
+}
+.comparefoot .segment {
+  min-width: 210px;
+}
+@media (max-width: 760px) {
+  .comparison {
+    grid-template-columns: 1fr;
+  }
+  .compare-dialog {
+    padding: 14px;
+  }
+  .comparison figcaption {
+    top: 6px;
+    left: 6px;
+    font-size: 11px;
+  }
+  .comparefoot {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+  .rig-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 4px;
+  }
+  .rig-grid span {
+    font-size: 11px;
+    padding-left: 1px;
+  }
+  #kew-engine {
+    display: none;
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "myshelf-open",
+  "version": "0.1.0",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check:release": "node scripts/check-release.mjs",
+    "start": "node scripts/start.mjs",
+    "start:local": "node --conditions=extended scripts/start.mjs --local-art",
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "build:local": "node --conditions=extended scripts/build.mjs --local-art",
+    "packs": "node scripts/packs.mjs",
+    "test": "node scripts/test.mjs",
+    "models": "node scripts/models.mjs",
+    "test:local": "node scripts/test.mjs --local-art"
+  },
+  "devDependencies": {
+    "@fontsource-variable/dm-sans": "5.3.0",
+    "@napi-rs/canvas": "0.1.80",
+    "esbuild": "0.28.2",
+    "jsdom": "25.0.1",
+    "lucide": "0.468.0",
+    "@mediapipe/tasks-vision": "0.10.21"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "imports": {
+    "#collection": {
+      "extended": "./.local/collection.js",
+      "default": "./client/src/core/collection.js"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+.preview-dialog { width: min(1100px, 94vw, max(690px, calc(158vh - 430px))); }
+.preview-dialog [hidden] { display: none !important; }
+.parallax-panel { border-top: 1px solid var(--line); margin-top: 18px; padding-top: 15px; }
+.motion-intro, .motion-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.motion-controls { margin: 12px 0 8px; }
+.motion-controls select { min-width: 90px; max-width: 240px; width: auto; flex: 1; }
+.motion-controls select, .motion-controls button { height: 36px; font-size: 13px; }
+.motion-controls button[aria-pressed='true'] { color: var(--green); background: var(--soft); border-color: var(--green); }
+.motion-intro span, .parallax-panel small { color: #61706a; font-size: 12px; }
+.parallax-panel small { display: block; line-height: 1.5; }
+@media(max-width: 720px) {
+  .motion-controls select { max-width: 100%; }
+  .motion-controls { gap: 7px; }
+  .preview-dialog .prev-tools { flex-wrap: wrap; gap: 12px; }
+}
